@@ -1,0 +1,53 @@
+MLP
+Camada            Saida             Parametros
+Flatten           784                        0
+Dense             256                  200.960
+Dropout           256                        0
+Dense             128                   32.896
+Dense             10                     1.290
+Total de parametros: 235.146
+
+LeNet
+Camada            Saida             Parametros
+Conv2D            28 x 28 x 20             520
+MaxPooling2D      14 x 14 x 20               0
+Conv2D            14 x 14 x 50          25.050
+MaxPooling2D      7 x 7 x 50                 0
+Flatten           2450                       0
+Dense             500                1.225.500
+Dense             10                     5.010
+Total de parametros: 1.256.080
+
+MiniVGGNet
+Camada            Saida             Parametros
+Conv2D            28 x 28 x 32             896
+Conv2D            28 x 28 x 32           9.248
+MaxPooling2D      14 x 14 x 32               0
+Dropout           14 x 14 x 32               0
+Conv2D            14 x 14 x 64          18.496
+Conv2D            14 x 14 x 64          36.928
+MaxPooling2D      7 x 7 x 64                 0
+Dropout           7 x 7 x 64                 0
+Flatten           3136                       0
+Dense             512                1.606.144
+Dropout           512                        0
+Dense             10                     5.130
+Total de parametros: 1.676.842
+
+MiniAlexNet
+Camada            Saida             Parametros
+Conv2D            28 x 28 x 32             832
+MaxPooling2D      14 x 14 x 32               0
+Conv2D            14 x 14 x 64          18.496
+MaxPooling2D      7 x 7 x 64                 0
+Conv2D            7 x 7 x 96            55.392
+Conv2D            7 x 7 x 96            83.040
+Conv2D            7 x 7 x 64            55.360
+MaxPooling2D      3 x 3 x 64                 0
+Flatten           576                        0
+Dropout           576                        0
+Dense             256                  147.712
+Dropout           256                        0
+Dense             128                   32.896
+Dense             10                     1.290
+Total de parametros: 395.018
